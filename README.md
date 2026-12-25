@@ -6,7 +6,7 @@
 
 | Total Problems | Topics |
 |---|---|
-| 61 | 14 |
+| 62 | 14 |
 
 ---
 
@@ -21,7 +21,7 @@
 - [geometry](#geometry) (1)
 - [greedy](#greedy) (21)
 - [implementation](#implementation) (26)
-- [math](#math) (29)
+- [math](#math) (30)
 - [number theory](#number-theory) (5)
 - [sortings](#sortings) (7)
 - [strings](#strings) (12)
@@ -152,6 +152,7 @@
 | 318A | [Even Odds](https://codeforces.com/contest/318/problem/A) | 900 | [C++23 (GCC 14-64, msys2)](https://github.com/DhairyaNagpal113/CP/blob/HEAD/318/A%20-%20Even%20Odds/solution.cpp) |
 | 546A | [Soldier and Bananas](https://codeforces.com/contest/546/problem/A) | 800 | [C++17 (GCC 7-32)](https://github.com/DhairyaNagpal113/CP/blob/HEAD/546/A%20-%20Soldier%20and%20Bananas/solution.cpp) |
 | 617A | [Elephant](https://codeforces.com/contest/617/problem/A) | 800 | [C++17 (GCC 7-32)](https://github.com/DhairyaNagpal113/CP/blob/HEAD/617/A%20-%20Elephant/solution.cpp) |
+| 1208A | [XORinacci](https://codeforces.com/contest/1208/problem/A) | 900 | [C++23 (GCC 14-64, msys2)](https://github.com/DhairyaNagpal113/CP/blob/HEAD/1208/A%20-%20XORinacci/solution.cpp) |
 | 1676B | [Equal Candies](https://codeforces.com/contest/1676/problem/B) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/DhairyaNagpal113/CP/blob/HEAD/1676/B%20-%20Equal%20Candies/solution.cpp) |
 | 1777A | [Everybody Likes Good Arrays!](https://codeforces.com/contest/1777/problem/A) | 800 | [C++17 (GCC 7-32)](https://github.com/DhairyaNagpal113/CP/blob/HEAD/1777/A%20-%20Everybody%20Likes%20Good%20Arrays!/solution.cpp) |
 | 1788A | [One and Two](https://codeforces.com/contest/1788/problem/A) | 800 | [C++17 (GCC 7-32)](https://github.com/DhairyaNagpal113/CP/blob/HEAD/1788/A%20-%20One%20and%20Two/solution.cpp) |
