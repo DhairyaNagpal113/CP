@@ -6,16 +6,18 @@
 
 | Total Problems | Topics |
 |---|---|
-| 64 | 14 |
+| 65 | 16 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
-- [*special](#special) (1)
+- [*special](#special) (2)
+- [binary search](#binary-search) (1)
 - [bitmasks](#bitmasks) (1)
 - [brute force](#brute-force) (12)
-- [constructive algorithms](#constructive-algorithms) (5)
+- [constructive algorithms](#constructive-algorithms) (6)
+- [data structures](#data-structures) (1)
 - [dp](#dp) (1)
 - [games](#games) (2)
 - [geometry](#geometry) (1)
@@ -23,7 +25,7 @@
 - [implementation](#implementation) (27)
 - [math](#math) (32)
 - [number theory](#number-theory) (5)
-- [sortings](#sortings) (7)
+- [sortings](#sortings) (8)
 - [strings](#strings) (12)
 - [two pointers](#two-pointers) (1)
 
@@ -34,6 +36,13 @@
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 158A | [Next Round](https://codeforces.com/contest/158/problem/A) | 800 | [C++17 (GCC 7-32)](https://github.com/DhairyaNagpal113/CP/blob/HEAD/158/A%20-%20Next%20Round/solution.cpp) |
+| 637B | [Chat Order](https://codeforces.com/contest/637/problem/B) | 1200 | [C++23 (GCC 14-64, msys2)](https://github.com/DhairyaNagpal113/CP/blob/HEAD/637/B%20-%20Chat%20Order/solution.cpp) |
+
+### binary search
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 637B | [Chat Order](https://codeforces.com/contest/637/problem/B) | 1200 | [C++23 (GCC 14-64, msys2)](https://github.com/DhairyaNagpal113/CP/blob/HEAD/637/B%20-%20Chat%20Order/solution.cpp) |
 
 ### bitmasks
 
@@ -62,11 +71,18 @@
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
+| 637B | [Chat Order](https://codeforces.com/contest/637/problem/B) | 1200 | [C++23 (GCC 14-64, msys2)](https://github.com/DhairyaNagpal113/CP/blob/HEAD/637/B%20-%20Chat%20Order/solution.cpp) |
 | 672B | [Different is Good](https://codeforces.com/contest/672/problem/B) | 1000 | [C++23 (GCC 14-64, msys2)](https://github.com/DhairyaNagpal113/CP/blob/HEAD/672/B%20-%20Different%20is%20Good/solution.cpp) |
 | 1831A | [Twin Permutations](https://codeforces.com/contest/1831/problem/A) | 800 | [C++17 (GCC 7-32)](https://github.com/DhairyaNagpal113/CP/blob/HEAD/1831/A%20-%20Twin%20Permutations/solution.cpp) |
 | 1837A | [Grasshopper on a Line](https://codeforces.com/contest/1837/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/DhairyaNagpal113/CP/blob/HEAD/1837/A%20-%20Grasshopper%20on%20a%20Line/solution.cpp) |
 | 1845A | [Forbidden Integer](https://codeforces.com/contest/1845/problem/A) | 800 | [C++17 (GCC 7-32)](https://github.com/DhairyaNagpal113/CP/blob/HEAD/1845/A%20-%20Forbidden%20Integer/solution.cpp) |
 | 1900A | [Cover in Water](https://codeforces.com/contest/1900/problem/A) | 800 | [C++17 (GCC 7-32)](https://github.com/DhairyaNagpal113/CP/blob/HEAD/1900/A%20-%20Cover%20in%20Water/solution.cpp) |
+
+### data structures
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 637B | [Chat Order](https://codeforces.com/contest/637/problem/B) | 1200 | [C++23 (GCC 14-64, msys2)](https://github.com/DhairyaNagpal113/CP/blob/HEAD/637/B%20-%20Chat%20Order/solution.cpp) |
 
 ### dp
 
@@ -199,6 +215,7 @@
 | 230A | [Dragons](https://codeforces.com/contest/230/problem/A) | 1000 | [C++23 (GCC 14-64, msys2)](https://github.com/DhairyaNagpal113/CP/blob/HEAD/230/A%20-%20Dragons/solution.cpp) |
 | 339A | [Helpful Maths](https://codeforces.com/contest/339/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/DhairyaNagpal113/CP/blob/HEAD/339/A%20-%20Helpful%20Maths/solution.cpp) |
 | 490A | [Team Olympiad](https://codeforces.com/contest/490/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/DhairyaNagpal113/CP/blob/HEAD/490/A%20-%20Team%20Olympiad/solution.cpp) |
+| 637B | [Chat Order](https://codeforces.com/contest/637/problem/B) | 1200 | [C++23 (GCC 14-64, msys2)](https://github.com/DhairyaNagpal113/CP/blob/HEAD/637/B%20-%20Chat%20Order/solution.cpp) |
 | 1676B | [Equal Candies](https://codeforces.com/contest/1676/problem/B) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/DhairyaNagpal113/CP/blob/HEAD/1676/B%20-%20Equal%20Candies/solution.cpp) |
 | 1896A | [Jagged Swaps](https://codeforces.com/contest/1896/problem/A) | 800 | [C++17 (GCC 7-32)](https://github.com/DhairyaNagpal113/CP/blob/HEAD/1896/A%20-%20Jagged%20Swaps/solution.cpp) |
 | 1903A | [Halloumi Boxes](https://codeforces.com/contest/1903/problem/A) | 800 | [C++17 (GCC 7-32)](https://github.com/DhairyaNagpal113/CP/blob/HEAD/1903/A%20-%20Halloumi%20Boxes/solution.cpp) |
